@@ -1,0 +1,207 @@
+{
+  "_about": "Manual fixes that always win over OpenStreetMap. Key = the pub's id in pubs.json. Use status 'closed' for a pub that has shut but is still on the map, or 'open' for one wrongly removed. You can also fix a name or area here. Use exclude: true (with the name) for places on the map as pubs that aren't really pubs, such as bars: they're removed and never added back.",
+  "osm-node-12919140489": {
+    "status": "closed",
+    "note": "Alpha Bottle Shop & Tap has closed"
+  },
+  "osm-node-12973082090": {
+    "exclude": true,
+    "name": "bSb",
+    "note": "A bar, not a pub"
+  },
+  "osm-node-12961242037": {
+    "exclude": true,
+    "name": "Lane7",
+    "note": "A bar, not a pub"
+  },
+  "osm-node-12961242035": {
+    "exclude": true,
+    "name": "Slug & Lettuce",
+    "note": "A bar, not a pub"
+  },
+  "osm-way-83823153": {
+    "exclude": true,
+    "name": "The Fleece",
+    "note": "A music venue, not a pub"
+  },
+  "osm-way-951655329": {
+    "exclude": true,
+    "name": "The Guinness Bar",
+    "note": "A bar, not a pub"
+  },
+  "osm-way-277928434": {
+    "exclude": true,
+    "name": "The Mall",
+    "note": "A bar, not a pub"
+  },
+  "osm-way-377394504": {
+    "exclude": true,
+    "name": "Thumps",
+    "note": "A bar, not a pub"
+  },
+  "osm-way-172988280": {
+    "exclude": true,
+    "name": "Filton and District Social Club",
+    "note": "A social club, not a pub"
+  },
+  "osm-way-109196970": {
+    "status": "closed",
+    "note": "Closed April 2026 (CAMRA)"
+  },
+  "osm-way-223598060": {
+    "status": "closed",
+    "note": "Closed September 2026 (CAMRA)"
+  },
+  "osm-way-552936745": {
+    "status": "closed",
+    "note": "Closed March 2025 (CAMRA)"
+  },
+  "osm-way-303296092": {
+    "status": "closed",
+    "note": "Closed March 2025 (CAMRA)"
+  },
+  "osm-way-193994543": {
+    "status": "closed",
+    "note": "Closed August 2023 (CAMRA)"
+  },
+  "osm-way-672549010": {
+    "status": "closed",
+    "note": "Closed 2022, now housing (CAMRA)"
+  },
+  "osm-way-326353155": {
+    "status": "closed",
+    "note": "Closed 2022 (CAMRA)"
+  },
+  "osm-way-552480298": {
+    "status": "closed",
+    "note": "Closed 2022 (CAMRA)"
+  },
+  "osm-way-302512003": {
+    "status": "closed",
+    "note": "Closed 2020 (CAMRA)"
+  },
+  "osm-way-354395240": {
+    "status": "closed",
+    "note": "Closed 2020 (CAMRA)"
+  },
+  "osm-way-305134112": {
+    "status": "closed",
+    "note": "Closed 2015 (CAMRA)"
+  },
+  "osm-way-298452540": {
+    "status": "closed",
+    "note": "Pub closed 2003; now a sports club (CAMRA)"
+  },
+  "osm-way-305533861": {
+    "name": "Cossham Inn",
+    "note": "Renamed (CAMRA)"
+  },
+  "osm-node-2837478244": {
+    "exclude": true,
+    "name": "The Chase Inn",
+    "note": "Now Chasers, a bar"
+  },
+  "osm-way-108832789": {
+    "name": "Hanley's",
+    "note": "Renamed (CAMRA)"
+  },
+  "osm-way-263435248": {
+    "name": "GRAK",
+    "note": "Renamed (CAMRA)"
+  },
+  "osm-way-217861635": {
+    "name": "Emerson's Green",
+    "note": "Renamed (CAMRA)"
+  },
+  "osm-node-9597192842": {
+    "exclude": true,
+    "name": "The Beckford",
+    "note": "Students' union"
+  },
+  "osm-way-1219634407": {
+    "exclude": true,
+    "name": "The Cricketers",
+    "note": "Removed by choice"
+  },
+  "osm-way-486460787": {
+    "exclude": true,
+    "name": "The Old Tavern",
+    "note": "Removed by choice"
+  },
+  "osm-node-1694620775": {
+    "exclude": true,
+    "name": "The Balloon Bar",
+    "note": "A bar, not a pub"
+  },
+  "osm-way-552935467": {
+    "exclude": true,
+    "name": "501 Bar",
+    "note": "A bar, not a pub"
+  },
+  "osm-node-12973082093": {
+    "exclude": true,
+    "name": "Mackenzies Bar + Kitchen",
+    "note": "A bar, not a pub"
+  },
+  "osm-node-12973082099": {
+    "exclude": true,
+    "name": "The Bristol Stable",
+    "note": "A restaurant, not a pub"
+  },
+  "osm-way-749833893": {
+    "exclude": true,
+    "name": "The Grapevine Brasserie",
+    "note": "A restaurant, not a pub"
+  },
+  "osm-node-12973154704": {
+    "exclude": true,
+    "name": "No.1 Harbourside",
+    "note": "A bar and venue, not a pub"
+  },
+  "osm-way-289453746": {
+    "exclude": true,
+    "name": "Smoke & Mirrors",
+    "note": "A bar, not a pub"
+  },
+  "exclude-chasers": {
+    "exclude": true,
+    "name": "Chasers",
+    "note": "A bar, not a pub"
+  },
+  "manual-ship-lower-park-row": {
+    "add": {
+      "name": "The Ship",
+      "address": "8 Lower Park Row",
+      "postcode": "BS1 5BJ",
+      "area": "City Centre",
+      "osm": "osm-way-191952475",
+      "lat": 51.455715,
+      "lon": -2.598836
+    },
+    "note": "Open per CAMRA (Nov 2026); the map wrongly marks it closed"
+  },
+  "manual-oneills-baldwin-street": {
+    "add": {
+      "name": "O'Neill's",
+      "address": "7-9 Baldwin Street",
+      "postcode": "BS1 1RU",
+      "area": "City Centre",
+      "osm": "osm-way-123969941",
+      "lat": 51.453605,
+      "lon": -2.596235
+    },
+    "note": "Counted as a pub; the map tags it as a nightclub"
+  },
+  "manual-love-inn-stokes-croft": {
+    "add": {
+      "name": "The Love Inn",
+      "address": "84 Stokes Croft",
+      "postcode": "BS1 3QY",
+      "area": "Kingsdown",
+      "osm": "osm-way-108795609",
+      "lat": 51.463155,
+      "lon": -2.589656
+    },
+    "note": "Counted as a pub; the map tags it as a bar"
+  }
+}

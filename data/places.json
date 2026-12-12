@@ -1,0 +1,770 @@
+[
+    {
+        "name":  "Winford",
+        "place":  "village",
+        "lat":  51.382238,
+        "lon":  -2.660644
+    },
+    {
+        "name":  "Avonmouth",
+        "place":  "suburb",
+        "lat":  51.498926,
+        "lon":  -2.695544
+    },
+    {
+        "name":  "Shirehampton",
+        "place":  "suburb",
+        "lat":  51.489266,
+        "lon":  -2.675962
+    },
+    {
+        "name":  "Iron Acton",
+        "place":  "village",
+        "lat":  51.549471,
+        "lon":  -2.462847
+    },
+    {
+        "name":  "Clifton",
+        "place":  "suburb",
+        "lat":  51.461588,
+        "lon":  -2.620285
+    },
+    {
+        "name":  "Filton",
+        "place":  "town",
+        "lat":  51.509833,
+        "lon":  -2.574101
+    },
+    {
+        "name":  "Stoke Gifford",
+        "place":  "village",
+        "lat":  51.515988,
+        "lon":  -2.544876
+    },
+    {
+        "name":  "Horfield",
+        "place":  "suburb",
+        "lat":  51.491856,
+        "lon":  -2.580096
+    },
+    {
+        "name":  "Eastville",
+        "place":  "suburb",
+        "lat":  51.473305,
+        "lon":  -2.559857
+    },
+    {
+        "name":  "Frampton Cotterell",
+        "place":  "village",
+        "lat":  51.533616,
+        "lon":  -2.475635
+    },
+    {
+        "name":  "Coalpit Heath",
+        "place":  "village",
+        "lat":  51.526436,
+        "lon":  -2.473130
+    },
+    {
+        "name":  "Westerleigh",
+        "place":  "village",
+        "lat":  51.515672,
+        "lon":  -2.434005
+    },
+    {
+        "name":  "Pucklechurch",
+        "place":  "village",
+        "lat":  51.486059,
+        "lon":  -2.434155
+    },
+    {
+        "name":  "Wick",
+        "place":  "village",
+        "lat":  51.453633,
+        "lon":  -2.430382
+    },
+    {
+        "name":  "Oldland Common",
+        "place":  "village",
+        "lat":  51.440098,
+        "lon":  -2.469484
+    },
+    {
+        "name":  "North Common",
+        "place":  "village",
+        "lat":  51.450825,
+        "lon":  -2.466046
+    },
+    {
+        "name":  "Siston",
+        "place":  "village",
+        "lat":  51.474850,
+        "lon":  -2.449547
+    },
+    {
+        "name":  "Easter Compton",
+        "place":  "village",
+        "lat":  51.539200,
+        "lon":  -2.617981
+    },
+    {
+        "name":  "Over",
+        "place":  "village",
+        "lat":  51.539560,
+        "lon":  -2.596001
+    },
+    {
+        "name":  "Hanham",
+        "place":  "suburb",
+        "lat":  51.449608,
+        "lon":  -2.516372
+    },
+    {
+        "name":  "Henbury",
+        "place":  "suburb",
+        "lat":  51.506908,
+        "lon":  -2.629394
+    },
+    {
+        "name":  "Dundry",
+        "place":  "village",
+        "lat":  51.397345,
+        "lon":  -2.639047
+    },
+    {
+        "name":  "Westbury on Trym",
+        "place":  "suburb",
+        "lat":  51.493635,
+        "lon":  -2.617945
+    },
+    {
+        "name":  "Bradley Stoke",
+        "place":  "town",
+        "lat":  51.535691,
+        "lon":  -2.549335
+    },
+    {
+        "name":  "Henleaze",
+        "place":  "suburb",
+        "lat":  51.484590,
+        "lon":  -2.611205
+    },
+    {
+        "name":  "Southmead",
+        "place":  "suburb",
+        "lat":  51.502168,
+        "lon":  -2.596623
+    },
+    {
+        "name":  "Brentry",
+        "place":  "suburb",
+        "lat":  51.511524,
+        "lon":  -2.605123
+    },
+    {
+        "name":  "Keynsham",
+        "place":  "town",
+        "lat":  51.415175,
+        "lon":  -2.498313
+    },
+    {
+        "name":  "Newton Saint Loe",
+        "place":  "village",
+        "lat":  51.381520,
+        "lon":  -2.427828
+    },
+    {
+        "name":  "Corston",
+        "place":  "village",
+        "lat":  51.386764,
+        "lon":  -2.441881
+    },
+    {
+        "name":  "Saltford",
+        "place":  "village",
+        "lat":  51.401790,
+        "lon":  -2.458981
+    },
+    {
+        "name":  "Redcliffe",
+        "place":  "suburb",
+        "lat":  51.450160,
+        "lon":  -2.587601
+    },
+    {
+        "name":  "Hallen",
+        "place":  "village",
+        "lat":  51.516944,
+        "lon":  -2.649401
+    },
+    {
+        "name":  "Backwell",
+        "place":  "village",
+        "lat":  51.412978,
+        "lon":  -2.739366
+    },
+    {
+        "name":  "Portbury",
+        "place":  "village",
+        "lat":  51.474295,
+        "lon":  -2.722808
+    },
+    {
+        "name":  "Wraxall",
+        "place":  "village",
+        "lat":  51.443736,
+        "lon":  -2.733825
+    },
+    {
+        "name":  "Pill",
+        "place":  "village",
+        "lat":  51.480816,
+        "lon":  -2.688357
+    },
+    {
+        "name":  "Easton in Gordano",
+        "place":  "village",
+        "lat":  51.478397,
+        "lon":  -2.701246
+    },
+    {
+        "name":  "Flax Bourton",
+        "place":  "village",
+        "lat":  51.421044,
+        "lon":  -2.708775
+    },
+    {
+        "name":  "Queen Charlton",
+        "place":  "village",
+        "lat":  51.401327,
+        "lon":  -2.527161
+    },
+    {
+        "name":  "Whitchurch",
+        "place":  "suburb",
+        "lat":  51.405400,
+        "lon":  -2.561578
+    },
+    {
+        "name":  "Norton Malreward",
+        "place":  "village",
+        "lat":  51.384055,
+        "lon":  -2.573547
+    },
+    {
+        "name":  "Bitton",
+        "place":  "village",
+        "lat":  51.423666,
+        "lon":  -2.459101
+    },
+    {
+        "name":  "Upton Cheyney",
+        "place":  "village",
+        "lat":  51.427756,
+        "lon":  -2.443111
+    },
+    {
+        "name":  "Barrow Gurney",
+        "place":  "village",
+        "lat":  51.408983,
+        "lon":  -2.677556
+    },
+    {
+        "name":  "St Werburgh\u0027s",
+        "place":  "suburb",
+        "lat":  51.469824,
+        "lon":  -2.575938
+    },
+    {
+        "name":  "Long Ashton",
+        "place":  "village",
+        "lat":  51.430150,
+        "lon":  -2.661841
+    },
+    {
+        "name":  "Abbots Leigh",
+        "place":  "village",
+        "lat":  51.460815,
+        "lon":  -2.659010
+    },
+    {
+        "name":  "Winterbourne",
+        "place":  "village",
+        "lat":  51.522433,
+        "lon":  -2.509034
+    },
+    {
+        "name":  "Winterbourne Down",
+        "place":  "village",
+        "lat":  51.515376,
+        "lon":  -2.501792
+    },
+    {
+        "name":  "Kelston",
+        "place":  "village",
+        "lat":  51.403979,
+        "lon":  -2.432192
+    },
+    {
+        "name":  "Abson",
+        "place":  "village",
+        "lat":  51.471841,
+        "lon":  -2.426408
+    },
+    {
+        "name":  "Westbury Park",
+        "place":  "suburb",
+        "lat":  51.479932,
+        "lon":  -2.611034
+    },
+    {
+        "name":  "Redland",
+        "place":  "suburb",
+        "lat":  51.472796,
+        "lon":  -2.600312
+    },
+    {
+        "name":  "Stoke Bishop",
+        "place":  "suburb",
+        "lat":  51.480413,
+        "lon":  -2.635691
+    },
+    {
+        "name":  "Sneyd Park",
+        "place":  "suburb",
+        "lat":  51.473550,
+        "lon":  -2.637764
+    },
+    {
+        "name":  "Frenchay",
+        "place":  "village",
+        "lat":  51.495547,
+        "lon":  -2.522728
+    },
+    {
+        "name":  "Fishponds",
+        "place":  "suburb",
+        "lat":  51.481580,
+        "lon":  -2.528941
+    },
+    {
+        "name":  "Staple Hill",
+        "place":  "suburb",
+        "lat":  51.481279,
+        "lon":  -2.508775
+    },
+    {
+        "name":  "Stapleton",
+        "place":  "suburb",
+        "lat":  51.481358,
+        "lon":  -2.555438
+    },
+    {
+        "name":  "Failand",
+        "place":  "village",
+        "lat":  51.440218,
+        "lon":  -2.691509
+    },
+    {
+        "name":  "Bedminster",
+        "place":  "suburb",
+        "lat":  51.436739,
+        "lon":  -2.604220
+    },
+    {
+        "name":  "Sea Mills",
+        "place":  "suburb",
+        "lat":  51.488385,
+        "lon":  -2.647856
+    },
+    {
+        "name":  "Broadmead",
+        "place":  "suburb",
+        "lat":  51.457707,
+        "lon":  -2.589118
+    },
+    {
+        "name":  "Catbrain",
+        "place":  "village",
+        "lat":  51.522882,
+        "lon":  -2.612466
+    },
+    {
+        "name":  "Patchway",
+        "place":  "town",
+        "lat":  51.531619,
+        "lon":  -2.576594
+    },
+    {
+        "name":  "Hotwells",
+        "place":  "suburb",
+        "lat":  51.450534,
+        "lon":  -2.621621
+    },
+    {
+        "name":  "Hortham",
+        "place":  "village",
+        "lat":  51.556821,
+        "lon":  -2.549917
+    },
+    {
+        "name":  "Cadbury Heath",
+        "place":  "village",
+        "lat":  51.450761,
+        "lon":  -2.485343
+    },
+    {
+        "name":  "Downend",
+        "place":  "suburb",
+        "lat":  51.489259,
+        "lon":  -2.504258
+    },
+    {
+        "name":  "Warmley",
+        "place":  "village",
+        "lat":  51.460562,
+        "lon":  -2.477848
+    },
+    {
+        "name":  "Swineford",
+        "place":  "village",
+        "lat":  51.419979,
+        "lon":  -2.445704
+    },
+    {
+        "name":  "Beach",
+        "place":  "village",
+        "lat":  51.435613,
+        "lon":  -2.425693
+    },
+    {
+        "name":  "Stoke Park",
+        "place":  "suburb",
+        "lat":  51.495858,
+        "lon":  -2.545676
+    },
+    {
+        "name":  "St Anne\u0027s",
+        "place":  "suburb",
+        "lat":  51.451075,
+        "lon":  -2.543521
+    },
+    {
+        "name":  "Felton",
+        "place":  "village",
+        "lat":  51.390526,
+        "lon":  -2.684963
+    },
+    {
+        "name":  "Little Stoke",
+        "place":  "suburb",
+        "lat":  51.523199,
+        "lon":  -2.559805
+    },
+    {
+        "name":  "Harry Stoke",
+        "place":  "village",
+        "lat":  51.507628,
+        "lon":  -2.547515
+    },
+    {
+        "name":  "Spike Island",
+        "place":  "suburb",
+        "lat":  51.447757,
+        "lon":  -2.610481
+    },
+    {
+        "name":  "Emersons Green",
+        "place":  "town",
+        "lat":  51.492841,
+        "lon":  -2.475893
+    },
+    {
+        "name":  "Stockwood",
+        "place":  "suburb",
+        "lat":  51.413922,
+        "lon":  -2.541785
+    },
+    {
+        "name":  "Charlton Hayes",
+        "place":  "suburb",
+        "lat":  51.528281,
+        "lon":  -2.576285
+    },
+    {
+        "name":  "Brislington",
+        "place":  "suburb",
+        "lat":  51.437796,
+        "lon":  -2.544538
+    },
+    {
+        "name":  "Almondsbury",
+        "place":  "village",
+        "lat":  51.553850,
+        "lon":  -2.572913
+    },
+    {
+        "name":  "Totterdown",
+        "place":  "suburb",
+        "lat":  51.440942,
+        "lon":  -2.575649
+    },
+    {
+        "name":  "St Andrew\u0027s",
+        "place":  "suburb",
+        "lat":  51.472083,
+        "lon":  -2.584476
+    },
+    {
+        "name":  "Kingswood",
+        "place":  "town",
+        "lat":  51.462740,
+        "lon":  -2.508392
+    },
+    {
+        "name":  "Lockleaze",
+        "place":  "suburb",
+        "lat":  51.490701,
+        "lon":  -2.565131
+    },
+    {
+        "name":  "Moorend",
+        "place":  "village",
+        "lat":  51.507948,
+        "lon":  -2.504211
+    },
+    {
+        "name":  "Cotham",
+        "place":  "suburb",
+        "lat":  51.464970,
+        "lon":  -2.598604
+    },
+    {
+        "name":  "Kingsdown",
+        "place":  "suburb",
+        "lat":  51.462525,
+        "lon":  -2.595457
+    },
+    {
+        "name":  "Redfield",
+        "place":  "suburb",
+        "lat":  51.458539,
+        "lon":  -2.558395
+    },
+    {
+        "name":  "St George",
+        "place":  "suburb",
+        "lat":  51.458894,
+        "lon":  -2.534168
+    },
+    {
+        "name":  "Blackhorse",
+        "place":  "suburb",
+        "lat":  51.494512,
+        "lon":  -2.483847
+    },
+    {
+        "name":  "Vinney Green",
+        "place":  "suburb",
+        "lat":  51.492281,
+        "lon":  -2.483483
+    },
+    {
+        "name":  "Knowle",
+        "place":  "suburb",
+        "lat":  51.428578,
+        "lon":  -2.577999
+    },
+    {
+        "name":  "Ashton Gate",
+        "place":  "suburb",
+        "lat":  51.439932,
+        "lon":  -2.618653
+    },
+    {
+        "name":  "Ashton Vale",
+        "place":  "suburb",
+        "lat":  51.431954,
+        "lon":  -2.625456
+    },
+    {
+        "name":  "Southville",
+        "place":  "suburb",
+        "lat":  51.443329,
+        "lon":  -2.601188
+    },
+    {
+        "name":  "Hartcliffe",
+        "place":  "suburb",
+        "lat":  51.406797,
+        "lon":  -2.598896
+    },
+    {
+        "name":  "Withywood",
+        "place":  "suburb",
+        "lat":  51.407318,
+        "lon":  -2.626242
+    },
+    {
+        "name":  "Barton Hill",
+        "place":  "suburb",
+        "lat":  51.455059,
+        "lon":  -2.563892
+    },
+    {
+        "name":  "St Philip\u0027s Marsh",
+        "place":  "suburb",
+        "lat":  51.446927,
+        "lon":  -2.569472
+    },
+    {
+        "name":  "Bishopston",
+        "place":  "suburb",
+        "lat":  51.478305,
+        "lon":  -2.595453
+    },
+    {
+        "name":  "St Paul\u0027s",
+        "place":  "suburb",
+        "lat":  51.462916,
+        "lon":  -2.584021
+    },
+    {
+        "name":  "Mangotsfield",
+        "place":  "suburb",
+        "lat":  51.483220,
+        "lon":  -2.484859
+    },
+    {
+        "name":  "Lyde Green",
+        "place":  "suburb",
+        "lat":  51.498644,
+        "lon":  -2.470333
+    },
+    {
+        "name":  "North Stoke",
+        "place":  "village",
+        "lat":  51.420138,
+        "lon":  -2.432685
+    },
+    {
+        "name":  "Longwell Green",
+        "place":  "suburb",
+        "lat":  51.437935,
+        "lon":  -2.491863
+    },
+    {
+        "name":  "Coombe Dingle",
+        "place":  "suburb",
+        "lat":  51.492189,
+        "lon":  -2.640055
+    },
+    {
+        "name":  "Hengrove",
+        "place":  "suburb",
+        "lat":  51.415911,
+        "lon":  -2.571250
+    },
+    {
+        "name":  "Lawrence Weston",
+        "place":  "suburb",
+        "lat":  51.501931,
+        "lon":  -2.658835
+    },
+    {
+        "name":  "Montpelier",
+        "place":  "suburb",
+        "lat":  51.467398,
+        "lon":  -2.584641
+    },
+    {
+        "name":  "Easton",
+        "place":  "suburb",
+        "lat":  51.464703,
+        "lon":  -2.567684
+    },
+    {
+        "name":  "Whitehall",
+        "place":  "suburb",
+        "lat":  51.463368,
+        "lon":  -2.552280
+    },
+    {
+        "name":  "Speedwell",
+        "place":  "suburb",
+        "lat":  51.466553,
+        "lon":  -2.533050
+    },
+    {
+        "name":  "Ashley Down",
+        "place":  "suburb",
+        "lat":  51.478287,
+        "lon":  -2.585152
+    },
+    {
+        "name":  "Northville",
+        "place":  "suburb",
+        "lat":  51.504079,
+        "lon":  -2.570726
+    },
+    {
+        "name":  "City Centre",
+        "place":  "suburb",
+        "lat":  51.453954,
+        "lon":  -2.597286
+    },
+    {
+        "name":  "Bedminster Down",
+        "place":  "suburb",
+        "lat":  51.424272,
+        "lon":  -2.617447
+    },
+    {
+        "name":  "St Philip\u0027s",
+        "place":  "suburb",
+        "lat":  51.453065,
+        "lon":  -2.575015
+    },
+    {
+        "name":  "Leigh Woods",
+        "place":  "village",
+        "lat":  51.453426,
+        "lon":  -2.635066
+    },
+    {
+        "name":  "Nibley",
+        "place":  "village",
+        "lat":  51.539509,
+        "lon":  -2.445660
+    },
+    {
+        "name":  "Engine Common",
+        "place":  "village",
+        "lat":  51.556703,
+        "lon":  -2.436545
+    },
+    {
+        "name":  "Brabazon",
+        "place":  "suburb",
+        "lat":  51.520665,
+        "lon":  -2.582924
+    },
+    {
+        "name":  "Bishopsworth",
+        "place":  "suburb",
+        "lat":  51.416804,
+        "lon":  -2.623195
+    },
+    {
+        "name":  "Hambrook",
+        "place":  "village",
+        "lat":  51.508674,
+        "lon":  -2.518068
+    },
+    {
+        "name":  "Soundwell",
+        "place":  "suburb",
+        "lat":  51.473225,
+        "lon":  -2.505509
+    }
+]
