@@ -1,6 +1,24 @@
 # Pub list changes
 
 ## 2026-12-12
+- New: Bristol Beer Factory Tap Room (Ashton Gate, added by hand)
+- New: Moor Beer Co (St Philip's, added by hand)
+- New: Left Handed Giant Brewery & Tap Room (St Philip's, added by hand)
+- New: Little Martha Brewing Taproom (St Philip's, added by hand)
+- New: Good Chemistry Brewing (St Philip's, added by hand)
+- New: Arbor Ales Brewery & Taproom (Easton, added by hand)
+- New: Wiper and True Taproom (St Paul's & St Werburgh's, added by hand)
+- New: New Bristol Brewery Taproom (St Paul's & St Werburgh's, added by hand)
+- New: LUPE Bar & Kitchen (Bedminster, added by hand)
+- New: The Den & Terrace (Clifton, added by hand)
+- New: Racks Bar & Kitchen (Clifton, added by hand)
+- New: Allstars Sports Bar (City Centre, added by hand)
+- New: Junction (Southville, added by hand)
+- New: Froth & Fries (City Centre, added by hand)
+- New: Hey Dude Bar (City Centre, added by hand)
+- New: The Blue Lagoon (Redland, added by hand)
+
+## 2026-12-12
 - New: The Ship (City Centre, added by hand)
 - New: O'Neill's (City Centre, added by hand)
 - New: The Love Inn (Kingsdown, added by hand)

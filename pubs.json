@@ -3,6 +3,24 @@
   "attribution": "Pub data © OpenStreetMap contributors, available under the Open Database Licence (ODbL)",
   "pubs": [
     {
+      "id": "manual-allstars",
+      "osm": "manual-allstars",
+      "manual": true,
+      "name": "Allstars Sports Bar",
+      "address": "15-19 Queens Road",
+      "postcode": "BS8 1QE",
+      "area": "City Centre",
+      "neighbourhood": "City Centre",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.455766,
+      "lon": -2.605165,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "osm-node-12919140489",
       "osm": "osm-node-12919140489",
       "name": "Alpha Bottle Shop & Tap",
@@ -17,6 +35,24 @@
       "website": null,
       "brewery": null,
       "status": "closed"
+    },
+    {
+      "id": "manual-arbor-ales",
+      "osm": "manual-arbor-ales",
+      "manual": true,
+      "name": "Arbor Ales Brewery & Taproom",
+      "address": "181 Easton Road",
+      "postcode": "BS5 0HQ",
+      "area": "Easton",
+      "neighbourhood": "Easton",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.462166,
+      "lon": -2.566102,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-372131579",
@@ -209,6 +245,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-bbf-tap-room",
+      "osm": "manual-bbf-tap-room",
+      "manual": true,
+      "name": "Bristol Beer Factory Tap Room",
+      "address": "291 North Street",
+      "postcode": "BS3 1JP",
+      "area": "Ashton Gate",
+      "neighbourhood": "Ashton Gate",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.442709,
+      "lon": -2.61531,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-267330959",
@@ -483,6 +537,24 @@
       "status": "open"
     },
     {
+      "id": "manual-froth-and-fries",
+      "osm": "manual-froth-and-fries",
+      "manual": true,
+      "name": "Froth & Fries",
+      "address": "26 Broad Street",
+      "postcode": "BS1 2HG",
+      "area": "City Centre",
+      "neighbourhood": "City Centre",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.455658,
+      "lon": -2.594717,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "osm-way-672549010",
       "osm": "osm-way-672549010",
       "name": "Fulford House",
@@ -580,6 +652,24 @@
       "status": "open"
     },
     {
+      "id": "manual-good-chemistry",
+      "osm": "manual-good-chemistry",
+      "manual": true,
+      "name": "Good Chemistry Brewing",
+      "address": "Unit 2, William Street",
+      "postcode": "BS2 0RG",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.454275,
+      "lon": -2.574074,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "osm-way-95462184",
       "osm": "osm-way-95462184",
       "name": "Grain Barge",
@@ -658,6 +748,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-hey-dude",
+      "osm": "manual-hey-dude",
+      "manual": true,
+      "name": "Hey Dude Bar",
+      "address": "19 King Street",
+      "postcode": "BS1 4EF",
+      "area": "City Centre",
+      "neighbourhood": "City Centre",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.45172,
+      "lon": -2.594755,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-93114307",
@@ -835,6 +943,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-junction",
+      "osm": "manual-junction",
+      "manual": true,
+      "name": "Junction",
+      "address": "Wapping Wharf",
+      "postcode": "BS1 6WE",
+      "area": "Southville",
+      "neighbourhood": "Southville",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.446968,
+      "lon": -2.599473,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-123960469",
@@ -1029,6 +1155,24 @@
       "status": "open"
     },
     {
+      "id": "manual-lhg-brewery-tap",
+      "osm": "manual-lhg-brewery-tap",
+      "manual": true,
+      "name": "Left Handed Giant Brewery & Tap Room",
+      "address": "Unit 3, St Philips Road",
+      "postcode": "BS2 0JE",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.456062,
+      "lon": -2.572058,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "osm-way-168520363",
       "osm": "osm-way-168520363",
       "name": "Left Handed Giant Brewpub",
@@ -1061,6 +1205,24 @@
       "status": "open"
     },
     {
+      "id": "manual-little-martha",
+      "osm": "manual-little-martha",
+      "manual": true,
+      "name": "Little Martha Brewing Taproom",
+      "address": "23 Oxford Street",
+      "postcode": "BS2 0QT",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.45128,
+      "lon": -2.577717,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "osm-way-675544668",
       "osm": "osm-way-675544668",
       "name": "Lodekka",
@@ -1091,6 +1253,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-lupe",
+      "osm": "manual-lupe",
+      "manual": true,
+      "name": "LUPE Bar & Kitchen",
+      "address": "63-65 North Street",
+      "postcode": "BS3 1ES",
+      "area": "Bedminster",
+      "neighbourhood": "Bedminster",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.440737,
+      "lon": -2.604375,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-747266122",
@@ -1173,6 +1353,24 @@
       "status": "open"
     },
     {
+      "id": "manual-moor-beer",
+      "osm": "manual-moor-beer",
+      "manual": true,
+      "name": "Moor Beer Co",
+      "address": "Days Road",
+      "postcode": "BS2 0QS",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.452373,
+      "lon": -2.573741,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "osm-way-280997088",
       "osm": "osm-way-280997088",
       "name": "Myrtle Tree",
@@ -1187,6 +1385,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-new-bristol-brewery",
+      "osm": "manual-new-bristol-brewery",
+      "manual": true,
+      "name": "New Bristol Brewery Taproom",
+      "address": "20A Wilson Street",
+      "postcode": "BS2 9HH",
+      "area": "St Paul's & St Werburgh's",
+      "neighbourhood": "St Paul's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.461101,
+      "lon": -2.582682,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-128801157",
@@ -1445,6 +1661,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-racks",
+      "osm": "manual-racks",
+      "manual": true,
+      "name": "Racks Bar & Kitchen",
+      "address": "St Paul's Road",
+      "postcode": "BS8 1LX",
+      "area": "Clifton",
+      "neighbourhood": "Clifton",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.458762,
+      "lon": -2.610952,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-265437244",
@@ -2186,6 +2420,24 @@
       "status": "open"
     },
     {
+      "id": "manual-blue-lagoon",
+      "osm": "manual-blue-lagoon",
+      "manual": true,
+      "name": "The Blue Lagoon",
+      "address": "18-20 Gloucester Road",
+      "postcode": "BS7 8AE",
+      "area": "Redland",
+      "neighbourhood": "Redland",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.471368,
+      "lon": -2.593044,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "osm-way-126489283",
       "osm": "osm-way-126489283",
       "name": "The Bridge Inn",
@@ -2617,6 +2869,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-den-and-terrace",
+      "osm": "manual-den-and-terrace",
+      "manual": true,
+      "name": "The Den & Terrace",
+      "address": "31 St Paul's Road",
+      "postcode": "BS8 1LX",
+      "area": "Clifton",
+      "neighbourhood": "Clifton",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.458835,
+      "lon": -2.610636,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-398943784",
@@ -5492,6 +5762,24 @@
       "website": null,
       "brewery": null,
       "status": "open"
+    },
+    {
+      "id": "manual-wiper-and-true",
+      "osm": "manual-wiper-and-true",
+      "manual": true,
+      "name": "Wiper and True Taproom",
+      "address": "Unit 11, City Business Park",
+      "postcode": "BS5 0SP",
+      "area": "St Paul's & St Werburgh's",
+      "neighbourhood": "St Paul's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.45895,
+      "lon": -2.574778,
+      "website": null,
+      "brewery": null,
+      "status": "open",
+      "addedOn": "2026-12-12"
     },
     {
       "id": "osm-way-125956104",

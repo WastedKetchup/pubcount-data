@@ -203,5 +203,229 @@
       "lon": -2.589656
     },
     "note": "Counted as a pub; the map tags it as a bar"
+  },
+  "manual-bbf-tap-room": {
+    "add": {
+      "name": "Bristol Beer Factory Tap Room",
+      "address": "291 North Street",
+      "postcode": "BS3 1JP",
+      "area": "Ashton Gate",
+      "neighbourhood": "Ashton Gate",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.442709,
+      "lon": -2.61531
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-moor-beer": {
+    "add": {
+      "name": "Moor Beer Co",
+      "address": "Days Road",
+      "postcode": "BS2 0QS",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.452373,
+      "lon": -2.573741
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-lhg-brewery-tap": {
+    "add": {
+      "name": "Left Handed Giant Brewery & Tap Room",
+      "address": "Unit 3, St Philips Road",
+      "postcode": "BS2 0JE",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.456062,
+      "lon": -2.572058
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-little-martha": {
+    "add": {
+      "name": "Little Martha Brewing Taproom",
+      "address": "23 Oxford Street",
+      "postcode": "BS2 0QT",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.45128,
+      "lon": -2.577717
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-good-chemistry": {
+    "add": {
+      "name": "Good Chemistry Brewing",
+      "address": "Unit 2, William Street",
+      "postcode": "BS2 0RG",
+      "area": "St Philip's",
+      "neighbourhood": "St Philip's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.454275,
+      "lon": -2.574074
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-arbor-ales": {
+    "add": {
+      "name": "Arbor Ales Brewery & Taproom",
+      "address": "181 Easton Road",
+      "postcode": "BS5 0HQ",
+      "area": "Easton",
+      "neighbourhood": "Easton",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.462166,
+      "lon": -2.566102
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-wiper-and-true": {
+    "add": {
+      "name": "Wiper and True Taproom",
+      "address": "Unit 11, City Business Park",
+      "postcode": "BS5 0SP",
+      "area": "St Paul's & St Werburgh's",
+      "neighbourhood": "St Paul's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.45895,
+      "lon": -2.574778
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-new-bristol-brewery": {
+    "add": {
+      "name": "New Bristol Brewery Taproom",
+      "address": "20A Wilson Street",
+      "postcode": "BS2 9HH",
+      "area": "St Paul's & St Werburgh's",
+      "neighbourhood": "St Paul's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.461101,
+      "lon": -2.582682
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-lupe": {
+    "add": {
+      "name": "LUPE Bar & Kitchen",
+      "address": "63-65 North Street",
+      "postcode": "BS3 1ES",
+      "area": "Bedminster",
+      "neighbourhood": "Bedminster",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.440737,
+      "lon": -2.604375
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-den-and-terrace": {
+    "add": {
+      "name": "The Den & Terrace",
+      "address": "31 St Paul's Road",
+      "postcode": "BS8 1LX",
+      "area": "Clifton",
+      "neighbourhood": "Clifton",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.458835,
+      "lon": -2.610636
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-racks": {
+    "add": {
+      "name": "Racks Bar & Kitchen",
+      "address": "St Paul's Road",
+      "postcode": "BS8 1LX",
+      "area": "Clifton",
+      "neighbourhood": "Clifton",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.458762,
+      "lon": -2.610952
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-allstars": {
+    "add": {
+      "name": "Allstars Sports Bar",
+      "address": "15-19 Queens Road",
+      "postcode": "BS8 1QE",
+      "area": "City Centre",
+      "neighbourhood": "City Centre",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.455766,
+      "lon": -2.605165
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-junction": {
+    "add": {
+      "name": "Junction",
+      "address": "Wapping Wharf",
+      "postcode": "BS1 6WE",
+      "area": "Southville",
+      "neighbourhood": "Southville",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.446968,
+      "lon": -2.599473
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-froth-and-fries": {
+    "add": {
+      "name": "Froth & Fries",
+      "address": "26 Broad Street",
+      "postcode": "BS1 2HG",
+      "area": "City Centre",
+      "neighbourhood": "City Centre",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.455658,
+      "lon": -2.594717
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-hey-dude": {
+    "add": {
+      "name": "Hey Dude Bar",
+      "address": "19 King Street",
+      "postcode": "BS1 4EF",
+      "area": "City Centre",
+      "neighbourhood": "City Centre",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.45172,
+      "lon": -2.594755
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
+  },
+  "manual-blue-lagoon": {
+    "add": {
+      "name": "The Blue Lagoon",
+      "address": "18-20 Gloucester Road",
+      "postcode": "BS7 8AE",
+      "area": "Redland",
+      "neighbourhood": "Redland",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.471368,
+      "lon": -2.593044
+    },
+    "note": "Added by hand Dec 2026 (on the user's visited list)"
   }
 }
