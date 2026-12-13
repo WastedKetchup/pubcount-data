@@ -91,6 +91,7 @@ async function main() {
   const isExcluded = (id, name) => excludedIds.has(id) || excludedNames.has(norm(name));
   const removed = doc.pubs.filter(p => isExcluded(p.id, p.name) || isExcluded(p.osm, p.name));
   const pubs = doc.pubs.filter(p => !removed.includes(p));
+  const before = JSON.stringify(doc.pubs); // snapshot now: later steps edit these pub objects in place
 
   // 1. Read the map: live pubs and "disused" pubs, with council and parish
   const osm = await fetchOverpass();
@@ -158,8 +159,14 @@ async function main() {
   // 4. Manual overrides always win
   // Pubs added by hand ("add" in overrides.json): places the map doesn't tag as a pub, but you count as one.
   for (const [id, o] of Object.entries(overrides)) {
-    if (!o.add || pubs.some(p => p.id === id)) continue;
+    if (!o.add) continue;
     const a = o.add;
+    const existing = pubs.find(p => p.id === id);
+    if (existing) {
+      // Already in the list: keep its location and address in step with overrides.json
+      for (const [f, v] of [["address", a.address || ""], ["postcode", a.postcode || null], ["lat", a.lat], ["lon", a.lon]]) existing[f] = v;
+      continue;
+    }
     pubs.push({ id, osm: a.osm || id, manual: true, name: a.name, address: a.address || "", postcode: a.postcode || null, area: a.area,
       neighbourhood: a.neighbourhood || a.area, council: a.council || "Bristol", parish: a.parish || null, lat: a.lat, lon: a.lon,
       website: a.website || null, brewery: null, status: "open", addedOn: today });
@@ -175,7 +182,6 @@ async function main() {
 
   // 5. Save
   const counts = Object.entries(changes).filter(([, v]) => v.length);
-  const before = JSON.stringify(doc.pubs);
   pubs.sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
   const pendingMissing = pubs.filter(p => p.missingRuns).map(p => p.name);
   console.log(`Map: ${live.size} pubs. List: ${pubs.filter(p => p.status === "open").length} open, ${pubs.filter(p => p.status === "closed").length} closed.`);

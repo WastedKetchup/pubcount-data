@@ -175,14 +175,14 @@
   "manual-ship-lower-park-row": {
     "add": {
       "name": "The Ship",
-      "address": "8 Lower Park Row",
+      "address": "7-9 Lower Park Row",
       "postcode": "BS1 5BJ",
       "area": "City Centre",
       "osm": "osm-way-191952475",
       "lat": 51.455715,
       "lon": -2.598836
     },
-    "note": "Open per CAMRA (Nov 2026); the map wrongly marks it closed"
+    "note": "Added by hand. Location and address from OpenStreetMap way/191952475."
   },
   "manual-oneills-baldwin-street": {
     "add": {
@@ -194,7 +194,7 @@
       "lat": 51.453605,
       "lon": -2.596235
     },
-    "note": "Counted as a pub; the map tags it as a nightclub"
+    "note": "Added by hand. Location and address from OpenStreetMap way/123969941."
   },
   "manual-love-inn-stokes-croft": {
     "add": {
@@ -206,7 +206,7 @@
       "lat": 51.463155,
       "lon": -2.589656
     },
-    "note": "Counted as a pub; the map tags it as a bar"
+    "note": "Added by hand. Location and address from OpenStreetMap way/108795609."
   },
   "manual-bbf-tap-room": {
     "add": {
@@ -217,10 +217,10 @@
       "neighbourhood": "Ashton Gate",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.442709,
-      "lon": -2.61531
+      "lat": 51.442652,
+      "lon": -2.615278
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/304146045."
   },
   "manual-moor-beer": {
     "add": {
@@ -231,24 +231,24 @@
       "neighbourhood": "St Philip's",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.452373,
-      "lon": -2.573741
+      "lat": 51.452355,
+      "lon": -2.573717
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/393897572."
   },
   "manual-lhg-brewery-tap": {
     "add": {
       "name": "Left Handed Giant Brewery & Tap Room",
-      "address": "Unit 3, St Philips Road",
+      "address": "Wadehurst Industrial Estate",
       "postcode": "BS2 0JE",
       "area": "St Philip's",
       "neighbourhood": "St Philip's",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.456062,
-      "lon": -2.572058
+      "lat": 51.4562,
+      "lon": -2.571963
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap node/8016851286."
   },
   "manual-little-martha": {
     "add": {
@@ -259,24 +259,24 @@
       "neighbourhood": "St Philip's",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.45128,
-      "lon": -2.577717
+      "lat": 51.45133,
+      "lon": -2.577706
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap node/9955567722."
   },
   "manual-good-chemistry": {
     "add": {
       "name": "Good Chemistry Brewing",
-      "address": "Unit 2, William Street",
+      "address": "William Street",
       "postcode": "BS2 0RG",
       "area": "St Philip's",
       "neighbourhood": "St Philip's",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.454275,
-      "lon": -2.574074
+      "lat": 51.45426,
+      "lon": -2.574132
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap node/12769108656."
   },
   "manual-arbor-ales": {
     "add": {
@@ -287,24 +287,24 @@
       "neighbourhood": "Easton",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.462166,
-      "lon": -2.566102
+      "lat": 51.462195,
+      "lon": -2.566029
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/689005070."
   },
   "manual-wiper-and-true": {
     "add": {
       "name": "Wiper and True Taproom",
-      "address": "Unit 11, City Business Park",
+      "address": "Units 11-15 Easton Road",
       "postcode": "BS5 0SP",
       "area": "St Paul's & St Werburgh's",
       "neighbourhood": "St Paul's",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.45895,
-      "lon": -2.574778
+      "lat": 51.458906,
+      "lon": -2.574856
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/670807643."
   },
   "manual-new-bristol-brewery": {
     "add": {
@@ -315,10 +315,10 @@
       "neighbourhood": "St Paul's",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.461101,
-      "lon": -2.582682
+      "lat": 51.461031,
+      "lon": -2.582634
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/625159221."
   },
   "manual-lupe": {
     "add": {
@@ -329,38 +329,38 @@
       "neighbourhood": "Bedminster",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.440737,
-      "lon": -2.604375
+      "lat": 51.440712,
+      "lon": -2.604313
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/311522873."
   },
   "manual-den-and-terrace": {
     "add": {
       "name": "The Den & Terrace",
-      "address": "31 St Paul's Road",
+      "address": "31 Saint Paul's Road",
       "postcode": "BS8 1LX",
       "area": "Clifton",
       "neighbourhood": "Clifton",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.458835,
-      "lon": -2.610636
+      "lat": 51.458848,
+      "lon": -2.610682
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap node/1104451450."
   },
   "manual-racks": {
     "add": {
       "name": "Racks Bar & Kitchen",
-      "address": "St Paul's Road",
+      "address": "Saint Pauls Road",
       "postcode": "BS8 1LX",
       "area": "Clifton",
       "neighbourhood": "Clifton",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.458762,
-      "lon": -2.610952
+      "lat": 51.458772,
+      "lon": -2.610929
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap node/4375465482."
   },
   "manual-allstars": {
     "add": {
@@ -371,24 +371,24 @@
       "neighbourhood": "City Centre",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.455766,
-      "lon": -2.605165
+      "lat": 51.455781,
+      "lon": -2.605192
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Not on OpenStreetMap yet: location is the ONS postcode centre (Open Government Licence)."
   },
   "manual-junction": {
     "add": {
       "name": "Junction",
-      "address": "Wapping Wharf",
+      "address": "Gaol Ferry Steps",
       "postcode": "BS1 6WE",
       "area": "Southville",
       "neighbourhood": "Southville",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.446968,
-      "lon": -2.599473
+      "lat": 51.446902,
+      "lon": -2.59951
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/444204525."
   },
   "manual-froth-and-fries": {
     "add": {
@@ -399,10 +399,10 @@
       "neighbourhood": "City Centre",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.455658,
-      "lon": -2.594717
+      "lat": 51.455545,
+      "lon": -2.594768
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/365012300."
   },
   "manual-hey-dude": {
     "add": {
@@ -413,10 +413,10 @@
       "neighbourhood": "City Centre",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.45172,
-      "lon": -2.594755
+      "lat": 51.45159,
+      "lon": -2.594733
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/1259796843."
   },
   "manual-blue-lagoon": {
     "add": {
@@ -427,9 +427,9 @@
       "neighbourhood": "Redland",
       "council": "Bristol",
       "parish": null,
-      "lat": 51.471368,
-      "lon": -2.593044
+      "lat": 51.471412,
+      "lon": -2.592946
     },
-    "note": "Added by hand Dec 2026 (on the user's visited list)"
+    "note": "Added by hand. Location and address from OpenStreetMap way/264387944."
   }
 }

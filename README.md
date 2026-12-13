@@ -38,4 +38,4 @@ Overrides always win over the map. You can also set `"name"` or `"area"`.
 
 ## Licence
 
-Pub data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the Open Database Licence (ODbL).
+Pub data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the Open Database Licence (ODbL). See [LICENSE](LICENSE). Pubs added by hand take their location and address from OpenStreetMap, or from the ONS postcode centre where a pub isn't on OpenStreetMap yet.
