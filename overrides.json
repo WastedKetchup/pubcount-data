@@ -1,5 +1,9 @@
 {
   "_about": "Manual fixes that always win over OpenStreetMap. Key = the pub's id in pubs.json. Use status 'closed' for a pub that has shut but is still on the map, or 'open' for one wrongly removed. You can also fix a name or area here. Use exclude: true (with the name) for places on the map as pubs that aren't really pubs, such as bars: they're removed and never added back.",
+  "osm-way-263435250": {
+    "name": "The Hobgoblin",
+    "note": "OpenStreetMap still calls it The Goblin's Tavern (Gloucester Road)"
+  },
   "osm-node-12919140489": {
     "status": "closed",
     "note": "Alpha Bottle Shop & Tap has closed"

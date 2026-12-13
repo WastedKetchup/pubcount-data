@@ -1,5 +1,8 @@
 # Pub list changes
 
+## 2026-12-13
+- Renamed: The Goblin's Tavern → The Hobgoblin (by hand)
+
 ## 2026-12-12
 - New: Bristol Beer Factory Tap Room (Ashton Gate, added by hand)
 - New: Moor Beer Co (St Philip's, added by hand)

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "attribution": "Pub data © OpenStreetMap contributors, available under the Open Database Licence (ODbL)",
   "pubs": [
     {
@@ -3193,22 +3193,6 @@
       "status": "open"
     },
     {
-      "id": "osm-way-263435250",
-      "osm": "osm-way-263435250",
-      "name": "The Goblin's Tavern",
-      "address": "69-71 Gloucester Road",
-      "postcode": "BS7 8AS",
-      "area": "Montpelier",
-      "neighbourhood": "St Andrew's",
-      "council": "Bristol",
-      "parish": null,
-      "lat": 51.47204,
-      "lon": -2.59176,
-      "website": null,
-      "brewery": null,
-      "status": "open"
-    },
-    {
       "id": "osm-way-405934119",
       "osm": "osm-way-405934119",
       "name": "The Good Intent",
@@ -3413,6 +3397,22 @@
       "parish": null,
       "lat": 51.46149,
       "lon": -2.602445,
+      "website": null,
+      "brewery": null,
+      "status": "open"
+    },
+    {
+      "id": "osm-way-263435250",
+      "osm": "osm-way-263435250",
+      "name": "The Hobgoblin",
+      "address": "69-71 Gloucester Road",
+      "postcode": "BS7 8AS",
+      "area": "Montpelier",
+      "neighbourhood": "St Andrew's",
+      "council": "Bristol",
+      "parish": null,
+      "lat": 51.47204,
+      "lon": -2.59176,
       "website": null,
       "brewery": null,
       "status": "open"
